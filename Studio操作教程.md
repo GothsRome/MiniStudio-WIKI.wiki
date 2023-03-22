@@ -398,7 +398,7 @@ vector4 | 四维坐标
 
 </body></html>
 
-### 骨骼槽位装备规范
+## 骨骼槽位装备规范
 - 骨骼模型简图，如下图：
 <div><img src=https://user-images.githubusercontent.com/121164547/226999130-e90dbc6f-7087-46a9-9a02-7d115ba9211b.png></div><br/>
 
