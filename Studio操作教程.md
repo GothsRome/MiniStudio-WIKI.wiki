@@ -1,5 +1,6 @@
 # MiniStudio快捷参考
 本指南概述了 `MiniStudio` 的基本功能，这是用于在 `MiniStudio` 中制作游戏、编写游戏脚本和测试游戏的多合一工具。
+
 # Studio基本操作
 ## MiniStudio菜单
 ### MiniStudio菜单栏
@@ -18,8 +19,10 @@
 ![image](https://user-images.githubusercontent.com/121164547/226799981-70029c53-aec7-4345-9316-29f79679bfb5.png)
 - **运行调试按钮**
 ![image](https://user-images.githubusercontent.com/121164547/226800031-caa148eb-f2f2-4efd-86cc-c214f0289402.png)
+
 ### 功能区栏
 菜单栏下方是功能区栏。当你单击 `Home`（首页）、 `Test`（测试）、 `Team`（团队创作）和 `Plugins`（插件）选项卡时，功能区中所显示的工具也会随之改变。
+
 ## 移动镜头
 在游戏编辑器窗口中，你可以通过以下控制项来移动镜头：
 <html>
@@ -110,3 +113,109 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 ### 5、资源商城里的工程
 到资源商城里获取其它创作者上传的工程，可作模板
 <div><img src=></div>
+
+## 场景节点的使用
+`WorkSpace` (管理器) 窗口可显示场景中每个沙盒节点的层次结构列表。可从 `View` (视图) 选项卡切换
+
+### 场景窗口
+场景节点呈树状层次结构排列，可进行拖拽、双击以及右键菜单栏展开等操作
+<div><img src=https://user-images.githubusercontent.com/121164547/226950790-0e55ecc5-a28d-4d30-a000-a3cf07b4b3de.png></div>
+
+### 节点操作
+- 支持拖拽移动节点到其它节点或其子节点位置
+- 左键单击选中节点，右键展开菜单操作栏
+<img src=https://user-images.githubusercontent.com/121164547/226951062-38bb7973-5f1d-462a-a592-474c90400c70.png>
+<ul><ul><li>重命名</li>
+<li>隐藏</li>
+<li>新增节点</li>
+<li>删除节点</li>
+<li>复制</li>
+<li>粘贴</li>
+<li>包节点</li>
+<li>上传云 (Upload to cloud resource)</li></ul></ul>
+<ul><li>左键双击节点，游戏场景窗回镜头会聚焦到该节点对象上。属性窗口会展示该节点的所有属性，可进行编辑。</li></ul>
+
+## 属性栏的使用
+当双击选中场景窗口中节点对象时，属性栏会展示出该节点相关的属性，我们可以对属性进行编辑操作，如位置和颜色等。
+- 点击非灰色的属性可以编辑当前属性
+- 点击分类或属性前方的箭头可以展开或折叠属性。
+
+### 节点属性的编辑
+**节点属性** 包含 **基础属性** 和 **自定义属性**
+<div><img src=https://user-images.githubusercontent.com/121164547/226962677-e208da26-78e8-49f8-b2e1-ef73aecdad58.png></div>
+
+### 基础属性
+- 基础属性是系统内置的，不允许删除，但绝大部分展示出来的属性是可以被开发者修改的。
+<html>
+<body>
+
+属性类型 | 说明
+-- | --
+数字 | 可以输入数字
+字符串 | 可以输入文字
+bool | 可以勾选确认
+数组 | 可以在展开后输入多组相同类型值 未展开时编辑暂时无效
+颜色 | 类似数组类型 未展开时编辑暂时无效
+资源 | 可以直接输入路径 点击后再次点击后方的三个点 可以选择上传资源或使用本地资源
+选项 | 可以从提供的多个选项中选择一个
+
+</body>
+</html>
+
+### 自定义属性
+- 当某个节点对象的属性不能满足开发者的需求的时候，我们提供了扩展属性，这个时候开发者可以通过 属性窗口 最下方的 `Custom Property` 按钮添加自定义属性。
+<div><img src=https://user-images.githubusercontent.com/121164547/226963843-132582c4-78b8-4704-b767-868d2ed85d20.png></div>
+<br/><p>支持扩展的自定义属性类型有</p>
+<div><img src=https://user-images.githubusercontent.com/121164547/226964068-f5b99ffd-e845-45d2-8f90-87d4b7f67a7b.png></div>
+<br/><html><body>
+
+属性类型 | 描述
+-- | --
+bool | BOOL类型 (布尔型逻辑变量)
+color | RGB颜色
+color array | RGB颜色列阵 (多个RGB颜色)
+double | 数字类型
+string | 字符串类型
+vector2 | 二维坐标
+vector3 | 三维坐标
+vector4 | 四维坐标
+
+</body></html>
+
+### 沙盒系统的使用
+`MiniStudio` 提供了微缩、蓝图和骨骼的编辑功能，用户可以通过 **`沙盒系统`** 入口新建 (点击空白，右键新建) 或编辑已有的模型。可以通过菜单栏 **`View`** (视图) **-> `选项卡` → `沙盒系统`** 打开窗口。
+<div><img src=https://user-images.githubusercontent.com/121164547/226965499-adfbb4bd-515a-4f4b-b88e-915eec4f9693.png></div>
+<br/><p>沙盒系统包括：</p>
+
+- 微缩
+- 蓝图
+- 骨骼
+
+### 微缩编辑
+![image](https://user-images.githubusercontent.com/121164547/226967951-b8ff2caa-7eb1-4dcb-974e-12990ec3b266.png)
+
+### 蓝图编辑
+![image](https://user-images.githubusercontent.com/121164547/226968026-4c5b22bf-e261-421c-8616-ced28dcdc985.png)
+
+### 骨骼编辑
+![image](https://user-images.githubusercontent.com/121164547/226968105-28373d06-fae9-416f-8e4f-d43215cec32d.png)
+
+## 模型的使用
+本文概述了从使用 `Autodesk Maya` 或 `Blender` 等工具创建的模型，向 `MiniStudio` 上传资源商城的过程。
+
+### 上传资源商城
+最简便的模型导入方法是使用 `View` (视图) 选项卡 → `资源商城` 窗口的 `+` (导入) 按钮。
+<div><img src=https://user-images.githubusercontent.com/121164547/226969137-ad59fda3-2188-4de2-bf9d-9fec6bd01e9f.png></div>
+完成上传后，将会在个人资源文件目录中显示该上传的模型。
+<br/>如图，上传一个 `spring` (弹簧) 的 `ojb` 模型：
+<div><img src=https://user-images.githubusercontent.com/121164547/226969580-1f4e2957-3a14-4cff-83d1-f60c30e49260.png></div>
+
+### 模型使用
+**一、直接从资源商城拖出放置模型**
+鼠标左键选中 `资源商城` 的模型 (不松开) ，拖动至地图区域，松开鼠标左键即自动放置到该位置。
+<div><img src=https://user-images.githubusercontent.com/121164547/226969580-1f4e2957-3a14-4cff-83d1-f60c30e49260.png></div>
+<br/>**二、创建model，修改属性配置成相应模型 (弹簧模型)**
+打开 `View` 视图选项卡 → `场景` 管理窗口，在 `WorkSpace` 中创建一个 `Model`。
+<div><img src=https://user-images.githubusercontent.com/121164547/226969580-1f4e2957-3a14-4cff-83d1-f60c30e49260.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226969580-1f4e2957-3a14-4cff-83d1-f60c30e49260.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226969580-1f4e2957-3a14-4cff-83d1-f60c30e49260.png></div>
