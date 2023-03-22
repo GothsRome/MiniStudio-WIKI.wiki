@@ -22,7 +22,7 @@
 菜单栏下方是功能区栏。当你单击 `Home`（首页）、 `Test`（测试）、 `Team`（团队创作）和 `Plugins`（插件）选项卡时，功能区中所显示的工具也会随之改变。
 ## 移动镜头
 在游戏编辑器窗口中，你可以通过以下控制项来移动镜头：
-</p><table><thead><tr><th style="text-align:left;"><div style="width:150px;"><strong>按键/快捷键</strong></div></th>
+</p><table><thead><tr><th style="text-align:left;"><div style="width:150px;"><strong>按键/<br/>快捷键</strong></div></th>
 <th style="text-align:left;"><div style="width:150px;"><strong>动作</strong></div></th>
 <th style="text-align:left;"><div style="width:500px;"><strong>描述</strong></div></th></tr></thead>
 <tbody><tr><td style="text-align:left;"><code>W</code></td><td style="text-align:left;">前进</td>
