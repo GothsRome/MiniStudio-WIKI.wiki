@@ -94,23 +94,23 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 ## 工程管理
 项目管理的使用
 
-### 1、工程管理模块
+### 1.工程管理模块
 项目的创建和删除
 <div><img src=https://user-images.githubusercontent.com/121164547/226945105-deaeecb0-e259-4872-8ca3-07547f229769.png></div>
 
-### 2、新建工程
+### 2.新建工程
 基于已提供的地图模板创建相应的地图工程
 <div><img src=https://user-images.githubusercontent.com/121164547/226945612-d393d85e-b7c1-4494-aad1-9e7afbf6589d.png></div>
 
-### 3、本地工程
+### 3.本地工程
 本地已经创建的地图工程
 <div><img src=https://user-images.githubusercontent.com/121164547/226947198-166aec54-73c8-4fb5-a1b5-853f3ebb054c.png></div>
 
-### 4、线上工程
+### 4.线上工程
 当前可加入联机编辑的地图工程，进入后即作为客机加入地图编辑
 <div><img src=https://user-images.githubusercontent.com/121164547/226947301-79c2bef3-b552-4bf8-9d21-eadd286d43f2.png></div>
 
-### 5、资源商城里的工程
+### 5.资源商城工程
 到资源商城里获取其它创作者上传的工程，可作模板
 <div><img src=></div>
 
