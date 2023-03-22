@@ -182,7 +182,7 @@ vector4 | 四维坐标
 
 </body></html>
 
-## 沙盒系统的使用
+## 沙盒系统
 `MiniStudio` 提供了微缩、蓝图和骨骼的编辑功能，用户可以通过 **`沙盒系统`** 入口新建 (点击空白，右键新建) 或编辑已有的模型。可以通过菜单栏 **`View`** (视图) **-> `选项卡` → `沙盒系统`** 打开窗口。
 <div><img src=https://user-images.githubusercontent.com/121164547/226965499-adfbb4bd-515a-4f4b-b88e-915eec4f9693.png></div>
 <br/><p>沙盒系统包括：</p>
