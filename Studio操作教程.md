@@ -297,13 +297,13 @@ vector4 | 四维坐标
 
 ### 一、如何创建主机
 1. 启动 `Studio` ，在 **`新建工程`** 栏选中一个模板 (如草地模板 `Grassland` ) **-> `新建`** 工程。
-<div><img src=https://user-images.githubusercontent.com/121164547/226988274-c559ff0f-8298-4e12-967e-7ef7ea56c90f.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226988274-c559ff0f-8298-4e12-967e-7ef7ea56c90f.png></div><br/>
 
 2. 创建完地图工程后，点击 **`文件` -> `关闭工程`** ，退回工程选择页。
-<div><img src=https://user-images.githubusercontent.com/121164547/226988516-c0015cbb-9deb-4055-a6b7-f0071af36423.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226988516-c0015cbb-9deb-4055-a6b7-f0071af36423.png></div><br/>
 
 3. 在 **`本地工程`** 栏选中刚刚创建的地图工程Grassland04。启动方式选择 **`联机编辑` -> `启动`**
-<div><img src=https://user-images.githubusercontent.com/121164547/226991066-7319199d-fff9-45a5-b0b5-e172e343856e.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226991066-7319199d-fff9-45a5-b0b5-e172e343856e.png></div><br/>
 
 4. 进入编辑器主页后，可以在 **`团队创作`** 窗口看到当前主机账号 (显示为绿色) 。可以通过 **`视图` -> `团队创作`** 打开 **`团队创作`** 窗口。
 <div><img src=https://user-images.githubusercontent.com/121164547/226989069-75419441-ae6a-4fe3-a154-dc822701b882.png></div>
@@ -311,23 +311,23 @@ vector4 | 四维坐标
 ### 二、客机如何加入联机编辑
 1. 启动 `Studio` 。在 **`在线工程`** 栏中找到将要参与的主机地图工程，如若没有看到，可以使用右下角的刷新试试。
 2. 选中要参与的联机地图工程，点击加入键。
-<div><img src=https://user-images.githubusercontent.com/121164547/226989445-365f5baa-e9d2-4edf-9d3a-ed082bb8357b.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226989445-365f5baa-e9d2-4edf-9d3a-ed082bb8357b.png></div><br/>
 
 3. 进入编辑器主页后，可以在 **`团队创作`** 窗口看到当前创作团队的主客机账号信息 (主机账号为绿色，客机账号为浅蓝色) 。
 <div><img src=https://user-images.githubusercontent.com/121164547/226989719-8a0b803d-1932-41f3-871c-5de7d849c83b.png></div>
 
 ### 三、联机创作
 1. 主机中，打开 **`视图` -> `方块操作`** 窗口，选中 **`添加`** 按钮，选择一个方块 (地心石) ，放置到地图中。
-<div><img src=https://user-images.githubusercontent.com/121164547/226990079-68eaf221-e656-4ac2-a7da-77054dba58b0.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226990079-68eaf221-e656-4ac2-a7da-77054dba58b0.png></div><br/>
 
 2. 客机视角，可以看到地图中相同坐标位置被放置了一个地心石方块。
-<div><img src=https://user-images.githubusercontent.com/121164547/226990176-9146948c-e3b6-4c59-9008-2cd0f70dd9dc.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226990176-9146948c-e3b6-4c59-9008-2cd0f70dd9dc.png></div><br/>
 
 3. 客机中，在节点列表中添加一个 `Model` 节点。
-<div><img src=https://user-images.githubusercontent.com/121164547/226990304-c9db4d7b-5b0a-4b4d-9aef-5d682fe7f59d.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226990304-c9db4d7b-5b0a-4b4d-9aef-5d682fe7f59d.png></div><br/>
 
 4. 客机视角中，可以看到地图中被放置了一个 `Model` 模型对象。
-<div><img src=https://user-images.githubusercontent.com/121164547/226990432-c6a62810-a323-4b43-bdb5-eef7e7bfb4e3.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226990432-c6a62810-a323-4b43-bdb5-eef7e7bfb4e3.png></div><br/>
 
 5. 主机视角中，可以看到地图中相同坐标位置被放置了一个 `Model` 模型对象。
 <div><img src=https://user-images.githubusercontent.com/121164547/226990520-addb3482-61a6-439e-a41b-285dcc8bac02.png></div>
@@ -351,15 +351,15 @@ vector4 | 四维坐标
 
 </body></html>
 
-1. **内置资源**
+1. **内置资源**<br/><br/>
 前缀是 `sandboxSysId://` ，是游戏内置的原生资源，一般在 `AssetRuntime/EngineResource/Assets/Resources` 文件夹下。
-<div><img src=https://user-images.githubusercontent.com/121164547/226994703-7c384d27-aee1-415e-9ffc-923e210c24bb.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226994703-7c384d27-aee1-415e-9ffc-923e210c24bb.png></div><br/>
 
-2. 地图目录资源
+2. **地图目录资源**<br/><br/>
 前缀是 `sandboxId://` ，是`w\*\*\*\*\*\*\*/sandbox/assets` 地图目录文件夹下的资源。
-<div><img src=https://user-images.githubusercontent.com/121164547/226994749-fd78d820-0efb-4a02-b630-154e62335133.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226994749-fd78d820-0efb-4a02-b630-154e62335133.png></div><br/>
 
-3. 云资源
+3. **云资源**<br/><br/>
 上传到云服的沙盒资源，如果是引擎支持的资源，使用引擎的同步加载接口加载 (沙盒层封装了请求下载路径并下载的过程) ，前缀是 `sandboxNetworkId://` 。<br/>
 <i>注意: 对于模型的云资源，因为模型分为 " `omod` \ `obj` \ `cm` \ `fcm` " 等不同格式，不同格式的加载方式不同，所以云资源需要指定文件类型，前缀的格式就是 `sandboxNetworkId&filetype=* ://"` 。</i>
 > 目前除了模型资源，其他资源不需要指定文件类型。
