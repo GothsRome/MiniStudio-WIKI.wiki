@@ -1,6 +1,6 @@
 # Studio基本操作
 ## MiniStudio菜单
-### MiniStudio 快捷参考
+### MiniStudio快捷参考
 本指南概述了 `MiniStudio` 的基本功能，这是用于在 `MiniStudio` 中制作游戏、编写游戏脚本和测试游戏的多合一工具。
 #### MiniStudio菜单栏
 在 `Studio` 窗口的最上方是一个包含以下项目的菜单栏：
