@@ -75,7 +75,7 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 可在游戏编辑器窗口完成大部分游戏设计，包括制作游戏、测试游戏，以及移动虚拟镜头等工作。
 <div><img src=https://user-images.githubusercontent.com/121164547/226937466-751b5c91-c6d3-488f-975b-2a5e57c05fb6.png></div>
 
-## 游戏测试
+### 游戏测试
 可通过菜单栏 **`调试运行`** 按钮对游戏执行测试，所有选项均可从 **`菜单栏运行按钮`** 和 `Test` (测试) 选项卡访问。
 
 ## 游戏设置
@@ -89,5 +89,23 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 # Studio功能使用
 ## 工程管理
 项目管理的使用
+
 ### 1、工程管理模块
 项目的创建和删除
+<div><img src=https://user-images.githubusercontent.com/121164547/226945105-deaeecb0-e259-4872-8ca3-07547f229769.png></div>
+
+### 2、新建工程
+基于已提供的地图模板创建相应的地图工程
+<div><img src=https://user-images.githubusercontent.com/121164547/226945612-d393d85e-b7c1-4494-aad1-9e7afbf6589d.png></div>
+
+### 3、本地工程
+本地已经创建的地图工程
+<div><img src=https://user-images.githubusercontent.com/121164547/226945612-d393d85e-b7c1-4494-aad1-9e7afbf6589d.png></div>
+
+### 4、线上工程
+当前可加入联机编辑的地图工程，进入后即作为客机加入地图编辑
+<div><img src=https://user-images.githubusercontent.com/121164547/226945612-d393d85e-b7c1-4494-aad1-9e7afbf6589d.png></div>
+
+### 5、资源商城里的工程
+到资源商城里获取其它创作者上传的工程，可作模板
+<div><img src=></div>
