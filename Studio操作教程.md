@@ -63,6 +63,7 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 ## 属性窗口
 `Properties`（属性）窗口也可从 `View`（视图）选项卡切换，其中显示了有关对象外观和行为的每个细节。例如，`Part` 具有 `Position` 、`Color` 和 `Size` 等属性，这些属性定义了部件的位置及其外观。
 <div><img src=https://user-images.githubusercontent.com/121164547/226936426-75094e6d-f06b-4448-ae1d-45b5e84abf0b.png></div>
+
 你可以选择多个对象以更改这些对象的属性。例如，如果你选择了多个对象，则更改 `Properties`（属性）窗口的 `Color` 值可立即设置这些对象的颜色。
 
 ## 保存并发布
@@ -100,11 +101,11 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 
 ### 3、本地工程
 本地已经创建的地图工程
-<div><img src=https://user-images.githubusercontent.com/121164547/226945612-d393d85e-b7c1-4494-aad1-9e7afbf6589d.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226947198-166aec54-73c8-4fb5-a1b5-853f3ebb054c.png></div>
 
 ### 4、线上工程
 当前可加入联机编辑的地图工程，进入后即作为客机加入地图编辑
-<div><img src=https://user-images.githubusercontent.com/121164547/226945612-d393d85e-b7c1-4494-aad1-9e7afbf6589d.png></div>
+<div><img src=https://user-images.githubusercontent.com/121164547/226947301-79c2bef3-b552-4bf8-9d21-eadd286d43f2.png></div>
 
 ### 5、资源商城里的工程
 到资源商城里获取其它创作者上传的工程，可作模板
