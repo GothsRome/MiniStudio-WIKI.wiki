@@ -25,8 +25,7 @@
 
 ## 移动镜头
 在游戏编辑器窗口中，你可以通过以下控制项来移动镜头：
-<html>
-<body>
+<html><body>
 
 按键/快捷键 | 动作 | 描述
 -- | -- | --
@@ -42,16 +41,15 @@
 鼠标中键 | 平移镜头 | 按住并拖动可以平移（滑动）镜头
 鼠标滚轮 | 缩放 | 缩放镜头
 
-</body>
-</html>
+</body></html>
 如果镜头未响应键盘控制键，请在游戏编辑器窗口中单击以将其激活。
 
 ## 节点列表窗口
-WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列表。可从 View （视图）选项卡切换。
+`WorkSpace` (管理器) 窗口可显示场景中每个对象的层次结构列表。可从 `View` (视图) 选项卡切换。
 <div><img src=https://user-images.githubusercontent.com/121164547/226935313-c02478cb-0be2-457b-b16d-6a662b5acd65.png></div>
 
 ## 转换对象
-你可以通过 `Home`（主页）选项卡访问 `Studio` 转换工具，从而定位对象和调整对象大小。
+你可以通过 `Home` (主页) 选项卡访问 `Studio` 转换工具，从而定位对象和调整对象大小。
 <html><body>
 
 快捷键 | 动作 | 描述
@@ -71,7 +69,7 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 
 ## 保存并发布
 保存作品的最佳方式是将其发布至 `MiniStudio` 的在线服务器。这样，你就能从任何可运行 `Studio` 的计算机上对其进行编辑。发布后，其他玩家也可以找到并体验你的作品。
-<br/>请选择 文件( `File` )→ 上传地图( 发布至 `MiniStudio` )发布你的作品。
+<br/>请选择 文件 ( `File` ) → 上传地图 ( 发布至 `MiniStudio` ) 发布你的作品。
 <div><img src=https://user-images.githubusercontent.com/121164547/226937466-751b5c91-c6d3-488f-975b-2a5e57c05fb6.png></div>
 
 ## 游戏管理器
@@ -107,23 +105,23 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 <div><img src=https://user-images.githubusercontent.com/121164547/226947198-166aec54-73c8-4fb5-a1b5-853f3ebb054c.png></div>
 
 ### 4.线上工程
-当前可加入联机编辑的地图工程，进入后即作为客机加入地图编辑
+当前可加入联机编辑的地图工程，进入后即作为客机加入地图编辑。
 <div><img src=https://user-images.githubusercontent.com/121164547/226947301-79c2bef3-b552-4bf8-9d21-eadd286d43f2.png></div>
 
 ### 5.资源商城工程
-到资源商城里获取其它创作者上传的工程，可作模板
+到资源商城里获取其它创作者上传的工程，可作模板。
 <div><img src=></div>
 
 ## 场景节点
-`WorkSpace` (管理器) 窗口可显示场景中每个沙盒节点的层次结构列表。可从 `View` (视图) 选项卡切换
+`WorkSpace` (管理器) 窗口可显示场景中每个沙盒节点的层次结构列表，可从 `View` (视图) 选项卡切换。
 
 ### 场景窗口
-场景节点呈树状层次结构排列，可进行拖拽、双击以及右键菜单栏展开等操作
+场景节点呈树状层次结构排列，可进行拖拽、双击以及右键菜单栏展开等操作。
 <div><img src=https://user-images.githubusercontent.com/121164547/226950790-0e55ecc5-a28d-4d30-a000-a3cf07b4b3de.png></div>
 
 ### 节点操作
-- 支持拖拽移动节点到其它节点或其子节点位置
-- 左键单击选中节点，右键展开菜单操作栏
+- 支持拖拽移动节点到其它节点或其子节点位置。
+- 左键单击选中节点，右键展开菜单操作栏。
 <img src=https://user-images.githubusercontent.com/121164547/226951062-38bb7973-5f1d-462a-a592-474c90400c70.png>
 <ul><ul><li>重命名</li>
 <li>隐藏</li>
@@ -137,33 +135,31 @@ WorkSpace （管理器）窗口可显示场景中每个对象的层次结构列�
 
 ## 属性栏
 当双击选中场景窗口中节点对象时，属性栏会展示出该节点相关的属性，我们可以对属性进行编辑操作，如位置和颜色等。
-- 点击非灰色的属性可以编辑当前属性
-- 点击分类或属性前方的箭头可以展开或折叠属性。
+- 点击非灰色的属性，可以编辑当前属性。
+- 点击分类或属性前方的箭头，可以展开或折叠属性。
 
 ### 节点属性的编辑
-**节点属性** 包含 **基础属性** 和 **自定义属性**
+**节点属性** 包含 **基础属性** 和 **自定义属性**。
 <div><img src=https://user-images.githubusercontent.com/121164547/226962677-e208da26-78e8-49f8-b2e1-ef73aecdad58.png></div>
 
 ### 基础属性
 - 基础属性是系统内置的，不允许删除，但绝大部分展示出来的属性是可以被开发者修改的。
-<html>
-<body>
+<html><body>
 
 属性类型 | 说明
 -- | --
 数字 | 可以输入数字
 字符串 | 可以输入文字
 bool | 可以勾选确认
-数组 | 可以在展开后输入多组相同类型值 未展开时编辑暂时无效
+数组 | 可以在展开后输入多组相同类型值，未展开时编辑暂时无效。
 颜色 | 类似数组类型 未展开时编辑暂时无效
-资源 | 可以直接输入路径 点击后再次点击后方的三个点 可以选择上传资源或使用本地资源
+资源 | 可以直接输入路径，点击后再次点击后方的三个点，可以选择上传资源或使用本地资源。
 选项 | 可以从提供的多个选项中选择一个
 
-</body>
-</html>
+</body></html>
 
 ### 自定义属性
-- 当某个节点对象的属性不能满足开发者的需求的时候，我们提供了扩展属性，这个时候开发者可以通过 属性窗口 最下方的 `Custom Property` 按钮添加自定义属性。
+- 当某个节点对象的属性不能满足开发者的需求的时候，我们提供了扩展属性，这个时候开发者可以通过 **`属性窗口`** 最下方的 `Custom Property` 按钮添加自定义属性。
 <div><img src=https://user-images.githubusercontent.com/121164547/226963843-132582c4-78b8-4704-b767-868d2ed85d20.png></div>
 <br/><p>支持扩展的自定义属性类型有</p>
 <div><img src=https://user-images.githubusercontent.com/121164547/226964068-f5b99ffd-e845-45d2-8f90-87d4b7f67a7b.png></div>
@@ -171,14 +167,14 @@ bool | 可以勾选确认
 
 属性类型 | 描述
 -- | --
-bool | BOOL类型 (布尔型逻辑变量)
-color | RGB颜色
-color array | RGB颜色列阵 (多个RGB颜色)
-double | 数字类型
-string | 字符串类型
-vector2 | 二维坐标
-vector3 | 三维坐标
-vector4 | 四维坐标
+`bool` | `BOOL` 类型 (布尔型逻辑变量)
+`color` | `RGB` 颜色
+`color array` | `RGB` 颜色列阵 (多个 `RGB` 颜色)
+`double` | 数字类型
+`string` | 字符串类型
+`vector2` | 二维坐标
+`vector3` | 三维坐标
+`vector4` | 四维坐标
 
 </body></html>
 
@@ -258,7 +254,7 @@ vector4 | 四维坐标
 在 **`文件` -> `设置` ->** `APPID` 下可以多 `APPID` 进行管理。开发者可以创建 `APPID` ，绑定地图至指定 `APPID` ，以及删除 `APPID` 。
 <div><img src=https://user-images.githubusercontent.com/121164547/226981759-21cfa167-eeae-469e-a97d-30e4a7f5cbb7.png></div>
 
-同一个 `APPID` 下的地图，使用 [CloudService](https://github.com/GothsRome/MiniStudio-WIKI/wiki/类#CloudService) 上传的数据都会共通。意味着开发者可以在甲地图上传数据，在乙地图使用。
+同一个 `APPID` 下的地图，使用 [`CloudService`](https://github.com/GothsRome/MiniStudio-WIKI/wiki/类#CloudService) 上传的数据都会共通。意味着开发者可以在甲地图上传数据，在乙地图使用。
 
 # Studio功能进阶
 ## 自定义方块
@@ -336,7 +332,7 @@ vector4 | 四维坐标
 *注：所有地图资源建议使用全英文路径和命名。*
 
 > 1、中文路径或命名可能导致解析的编码不匹配从而出现乱码；<br/>
-> 2、地图中的中文资源可能会导致MiniGame下载该游戏地图解压失败。
+> 2、地图中的中文资源可能会导致 `MiniGame` 下载该游戏地图解压失败。
 
 ## 资源背包命名规范
 - **资源ID简介**
