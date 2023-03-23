@@ -291,7 +291,7 @@ bool | 可以勾选确认
 ## 团队创作
 - **局域网联机**
 
-### 一、如何创建主机
+### 一、创建主机
 1. 启动 `Studio` ，在 **`新建工程`** 栏选中一个模板 (如草地模板 `Grassland` ) **-> `新建`** 工程。
 <div><img src=https://user-images.githubusercontent.com/121164547/226988274-c559ff0f-8298-4e12-967e-7ef7ea56c90f.png></div><br/>
 
@@ -304,7 +304,7 @@ bool | 可以勾选确认
 4. 进入编辑器主页后，可以在 **`团队创作`** 窗口看到当前主机账号 (显示为绿色) 。可以通过 **`视图` -> `团队创作`** 打开 **`团队创作`** 窗口。
 <div><img src=https://user-images.githubusercontent.com/121164547/226989069-75419441-ae6a-4fe3-a154-dc822701b882.png></div>
 
-### 二、客机如何加入联机编辑
+### 二、客机加入联机编辑
 1. 启动 `Studio` 。在 **`在线工程`** 栏中找到将要参与的主机地图工程，如若没有看到，可以使用右下角的刷新试试。
 2. 选中要参与的联机地图工程，点击加入键。
 <div><img src=https://user-images.githubusercontent.com/121164547/226989445-365f5baa-e9d2-4edf-9d3a-ed082bb8357b.png></div><br/>
