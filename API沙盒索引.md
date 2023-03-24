@@ -233,11 +233,11 @@
     - [Vector3 (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#Vector3 (数据类型))
     - [Vector4](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#Vector4)
 
-# Lua文档索引
+# Lua文档
 -
-    - [LuaFunction](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#LuaFunction)
-    - [Notify](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#Notify)
+    - LuaFunction
+    - Notify
     - ReflexMap
-    - [SBXSignal](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#SBXSignal)
-    - [Tuple](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#Tuple)
-    - [void](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#void)
+    - SBXSignal
+    - Tuple  ReflexTuple为多个变量的集合，当返回或输入值为Tuple时，代表具有多个值。
+    - void  无类型，常用于无函数返回值的函数属性。
