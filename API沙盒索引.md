@@ -239,5 +239,7 @@
     - Notify
     - ReflexMap
     - SBXSignal
-    - Tuple  ReflexTuple为多个变量的集合，当返回或输入值为Tuple时，代表具有多个值。
-    - void  无类型，常用于无函数返回值的函数属性。
+    - Tuple<br/>
+      ReflexTuple为多个变量的集合，当返回或输入值为Tuple时，代表具有多个值。
+    - void<br/>
+      无类型，常用于无函数返回值的函数属性。
