@@ -23,7 +23,7 @@
     - [Block](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#block)
     - [BlockMaterial](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#blockMaterial)
     - [BluePrint](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bluePrint)
-    - [Bool (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool (类))
+    - [Bool (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool类)
 - C
     - [Camera](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#camera)
     - [Chat](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#chat)
@@ -41,8 +41,8 @@
     - [CoreUI](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#coreUI)
 - D
     - [Decal](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#decal)
-    - [DefaultEffect (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultEffect(类))
-    - [DefaultSound (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultSound(类))
+    - [DefaultEffect (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultEffect类)
+    - [DefaultSound (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultSound类)
 - E
     - [EffectObject](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#effectObject)
     - [Environment](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#environment)
@@ -62,7 +62,7 @@
 - I
     - [InputObject](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#inputObject)
     - [InputObjectSignal](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#inputObjectSignal)
-    - [Int (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#int(类))
+    - [Int (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#int类)
 - J
     - [Joint](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#joint)
 - L
@@ -105,7 +105,7 @@
     - [SpawnService](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#spawnService)
     - [SpringJoint](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#springJoint)
     - [StickJoint](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#stickJoint)
-    - [String (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#string(类))
+    - [String (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#string类)
 - T
     - [Team](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#team)
     - [Teams](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#teams)
@@ -132,7 +132,7 @@
     - [UIVideoImage](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#uIVideoImage)
     - [UserInputService](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#userInputService)
 - V
-    - [Vector3 (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3(类))
+    - [Vector3 (类)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3类)
     - [VisibleJoint](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#visibleJoint)
     - [Voxel](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#voxel)
 - W
@@ -153,8 +153,8 @@
     - [CameraType](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#cameraType)
     - [ContextActionType](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#contextActionType)
 - D
-    - [DefaultEffect (枚举)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultEffect(枚举))
-    - [DefaultSound (枚举)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultSound(枚举))
+    - [DefaultEffect (枚举)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultEffect枚举)
+    - [DefaultSound (枚举)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#defaultSound枚举)
     - [DepthFunc](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#depthFunc)
     - [DimensionUnit](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#dimensionUnit)
     - [DownEffect](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#downEffect)
@@ -211,7 +211,7 @@
 
 # 数据类型索引
 - B
-    - [Bool (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool(数据类型))
+    - [Bool (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool数据类型)
 - C
     - [ColorValue](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#colorValue)
     - [ColorQuad](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#colorQuad)
@@ -220,17 +220,17 @@
 - F
     - [Float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float)
 - I
-    - [Int (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#int(数据类型))
+    - [Int (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#int数据类型)
 - Q
     - [Quaternion](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#quaternion)
 - R
     - [Ray](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#ray)
     - [Rect](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#rect)
 - S
-    - [String (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#string(数据类型))
+    - [String (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#string数据类型)
 - V
     - [Vector2](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector2)
-    - [Vector3 (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3(数据类型))
+    - [Vector3 (数据类型)](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型)
     - [Vector4](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector4)
 
 # Lua文档
@@ -240,6 +240,6 @@
     - ReflexMap
     - SBXSignal
     - Tuple<br/>
-      ReflexTuple为多个变量的集合，当返回或输入值为Tuple时，代表具有多个值。
+      `ReflexTuple` 为多个变量的集合，当返回或输入值为 `Tuple` 时，代表具有多个值。
     - void<br/>
       无类型，常用于无函数返回值的函数属性。
