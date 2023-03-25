@@ -22,22 +22,241 @@
 <br/>是否可同步。
 
 ### 函数
+<html><body>
 
+SBXSignal<SandboxNode>&nbsp;Clone() |  
+-- | --
+节点克隆，克隆反射属性，自定义属性，以及包含的子对象； |  
+返回类型 | 概要
+SandboxNode | 克隆的节点
+
+</body></html>
+<html><body>
+
+SandboxNode&nbsp;FindFirstChild(string name) |   |   |  
+-- | -- | -- | --
+通过节点名找到节点对象； |   |   |  
+参数名称 | 类别 | 默认 | 描述
+name | string |   | 节点名
+返回类型 |   |   | 概要
+SandboxNode |   |   | 节点对象
+
+</body></html>
+
+- [void](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#void) Destroy
+<br/>销毁节点
+
+<html><body>
+
+[void](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#void)&nbsp;SetParent(SandboxNode parent) |   |   |  
+-- | -- | -- | --
+锁定时间 |   |   |  
+参数名称 | 类别 | 默认 | 描述
+parent | SandboxNode |   | 父节点
+
+</body></html>
+<html><body>
+
+[int](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#int数据类型)&nbsp;GetNodeid() |  
+-- | --
+获取节点id |  
+返回类型 | 概要
+[int](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#int数据类型) | 节点id ，`SandboxNodeID`
+
+</body></html>
+<html><body>
+
+ReflexVariant&nbsp;GetAttribute(string attr) |   |   |  
+-- | -- | -- | --
+获取 `key` 为 `attr` 的反射属性 |   |   |  
+参数名称 | 类别 | 默认 | 描述
+attr | string |   | 属性key字符串 | 属性 `key` 字符串
+返回类型 |   |   | 概要
+ReflexVariant |   |   | 反射属性
+
+</body></html>
+<html><body>
+
+[bool](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool数据类型)&nbsp;SetAttribute(string attr, ReflexVariant value) |   |   |  
+-- | -- | -- | --
+设置反射的属性值 |   |   |  
+参数名称 | 类别 | 默认 | 描述
+attr | string |   | 属性 `key` 字符串
+value | ReflexVariant |   | 反射属性
+返回类型 |   |   | 概要
+bool |   |   | 返回 `true` ，`key` 为 `attr` ，对应 `value` 为 `ReflexVariant` 的反射属性值设置成功。
+
+</body></html>
+<html><body>
+
+[bool](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool数据类型)&nbsp;AddAttribute(string attr, TYPE type) |   |   |  
+-- | -- | -- | --
+添加反射属性 |   |   |  
+参数名称 | 类别 | 默认 | 描述
+attr | string |   | 属性 `key` 字符串
+type | TYPE |   | 属性 `key` 对应的属性值类型,参见枚举 `Attribute::TYPE`
+返回类型 |   |   | 概要
+bool |   |   | 返回 `true` ，新增一条值类型为 `type` 的反射属性成功
+
+</body></html>
+<html><body>
+
+[void](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#void)&nbsp;DeleteAttribute (string attr) |   |   |  
+-- | -- | -- | --
+删除一条反射属性 |   |   |  
+参数名称 | 类别 | 默认 | 描述
+attr | string |   | 反射属性 `key` 字符串
+
+</body></html>
+<html><body>
+
+[bool](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool数据类型)&nbsp;IsA([string](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#string) value) |   |   |  
+-- | -- | -- | --
+判断节点的 `ClassType` 是不是属于 `value` 代表的 `ClassType` |   |   |  
+参数名称 | 类别 | 默认 | 描述
+value | string |   | `ClassType` 字符串
+返回类型 |   |   | 概要
+bool |   |   | 返回 `true` ，表示节点 `ClassType` 属于 `value` 代表的 `ClassType`
+
+</body></html>
 
 ### 事件
+<html><body>
+
+SBXSignal<SandboxNode>&nbsp;NotifyAncestryChanged() |   |   |  
+-- | -- | -- | --
+祖先节点变化，父级或任一祖先节点变化 |   |   |  
+返回类型 |   |   | 概要
+SBXSignal |   |   | 祖先节点变化时触发，事件参数为 `SandboxNode node`
+SBXSignal参数名称 | 类别 | 默认 | 描述
+node | SandboxNode |   | 发生祖先节点变化的节点
+
+</body></html>
+<html><body>
+
+SBXSignal<SandboxNode>&nbsp;NotifyParentChanged() |   |   |  
+-- | -- | -- | --
+父节点变化，父级节点变化 |   |   |  
+返回类型 |   |   | 概要
+SBXSignal |   |   | 父节点变化时触发，事件参数为 `SandboxNode node`
+SBXSignal参数名称 | 类别 | 默认 | 描述
+node | SandboxNode |   | 变化后的父级节点
+
+</body></html>
+<html><body>
+
+SBXSignal<SandboxNode>&nbsp;NotifyChildAdded() |   |   |  
+-- | -- | -- | --
+新增子节点触发该事件 |   |   |  
+返回类型 |   |   | 概要
+SBXSignal |   |   | 新增子节点时触发，事件参数为 `SandboxNode node`
+SBXSignal参数名称 | 类别 | 默认 | 描述
+node | SandboxNode |   | 新增加的字节点
+
+</body></html>
+<html><body>
+
+SBXSignal<SandboxNode>&nbsp;NotifyChildRemoved() |   |   |  
+-- | -- | -- | --
+移除子节点触发该事件 |   |   |  
+返回类型 |   |   | 概要
+SBXSignal |   |   | 移除子节点时触发，事件参数为 `SandboxNode node`
+SBXSignal参数名称 | 类别 | 默认 | 描述
+node | SandboxNode |   | 移除的子节点
+
+</body></html>
+<html><body>
+
+SBXSignal<SandboxNode>&nbsp;NotifyAttributeChanged() |   |   |  
+-- | -- | -- | --
+属性发生变化后触发该事件 |   |   |  
+返回类型 |   |   | 概要
+SBXSignal |   |   | 属性发生变化时触发，事件参数为 `string attr`
+SBXSignal参数名称 | 类别 | 默认 | 描述
+attrName | string |   | 发生变化的属性名称
+
+</body></html>
+<html><body>
+
+SBXSignal<SandboxNode>&nbsp;NotifyCustomAttrChanged() |   |   |  
+-- | -- | -- | --
+自定义属性发生变化 |   |   |  
+返回类型 |   |   | 概要
+SBXSignal |   |   | 自定义属性发生变化时触发，事件参数为 `string cusAttrName`
+SBXSignal参数名称 | 类别 | 默认 | 描述
+cusAttrName | string |   | 发生变化的自定义属性名称
+
+</body></html>
 
 
 ### 示例代码
-
+```lua
+--SandboxNode node 有一个自定义属性 bool类型 名字是test_k
+local v = node:GetAttribute("test_k")
+```
 
 ## Joint
-
+- 描述
+    - 连接两个物理模型的节点，继承自 [`SandboxNode`](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#sandboxnode) 。
+- 属性
+    - SandboxNode attachment0
+<br/>连接第一个物理模型
+    - SandboxNode attachment1
+<br/>连接第二个物理模型
 
 ## ScriptNode
-
+- 描述
+    - 用于脚本的节点，继承自 [`SandboxNode`](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#sandboxnode) 。
+- 属性
+    - string luafile
+<br/>加载模式是 `LoadMode::LUAFILE` 时会执行设置的 `luafile` 的 `string` 内容
+    - string code
+<br/>加载模式是 `LoadMode::LUACODE` 时会执行设置 `code` 的字符串内容
+- 示例代码
+```lua
+--创建实例
+local newScript = SandboxNode.new('ScriptNode')
+--设置名字
+newScript .Name = "my_script"
+--设置脚本节点对应的文件
+newScript.luafile = "res/jsonFiles/demo/SandboxNodeDemo.lua"
+--设置脚本节点对应的  `string`
+newScript.code = "print('hello script')"
+```
 
 ## Transform
+- 描述
+    - 位移和旋转等操作的基类节点，继承自 [`SandboxNode`](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#sandboxnode) 。
+- 属性
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) Position
+<br/>全局坐标 `Rainbow::Vector3f`
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) LocalPosition
+<br/>局部坐标 `Rainbow::Vector3f`
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) Euler
+<br/>全局欧拉角 `Rainbow::Vector3f`
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) LocalEuler
+<br/>局部欧拉角 `Rainbow::Vector3f`
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) LocalScale
+<br/>局部大小 `Rainbow::Vector3f`
+    - [Quaternion](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#quaternion) Rotation
+<br/>全局旋转 `Rainbow::Quaternionf`
+    - [Quaternion](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#quaternion) LocalRotation
+<br/>局部旋转 `Rainbow::Quaternionf`
+    - [bool](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#bool数据类型) CubeBorderEnable
+<br/>立方体边框是否被禁止
+    - [ColorQuad](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#colorquad) CubeBorderColor
+<br/>立方体边框颜色 `Rainbow::ColorQuad`
 
+- 示例代码
+```lua
+local trans = SandboxNode.new('Transform')
+local workSpace = game.WorkSpace
+trans:SetParent(workSpace)
+--设置全局位置
+trans.Position = Vector3.new(100, 100, 100)
+--设置局部大小
+trans.LocalScale = Vector3.new(20, 1, 1)
+```
 
 # 类
 
@@ -46,6 +265,9 @@
 
 
 # 数据类型
+## Void
+无类型，常用于无函数返回值的函数属性。
+
 ## Bool(数据类型)
 - 布尔型逻辑变量，用于判断条件是否成立。
 - 相当于一位二进制数，只有两个值：`false` 和 `true` ，false = 否 =0 ，true = 是 = 1 。
@@ -151,4 +373,3 @@
 
 
 ### 示例代码
-
