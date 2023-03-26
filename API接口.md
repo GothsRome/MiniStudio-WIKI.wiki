@@ -595,6 +595,16 @@ print("color R:"..tostring(color.R).." G:"..tostring(color.G).." B:"..tostring(c
 
 ## Quaternion
 - 描述：四元数
+- 属性
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x
+<br/>x值
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y
+<br/>y值
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) z
+<br/>z值
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) w
+<br/>w值
+
 - 函数/示例代码
 ```lua
 local q1 = Quaternion.new(0,0,2,1)
