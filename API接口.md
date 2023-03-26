@@ -302,7 +302,7 @@ trans.LocalScale = Vector3.new(20, 1, 1)
     - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y
 <br/>y坐标
 
-- 函数示例代码
+- 函数/示例代码
     - 构造函数
 <br/>new( [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x ,[float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y )
 ```lua
@@ -337,107 +337,298 @@ print("v7 x:"..tostring(v7.x).." y:"..tostring(v7.y))
 --v7 x:-100 y:-100
 ```
 <ul><ul><li>单位化函数</li></ul></ul>
-Vector2.Normalize(v1) ⇔ v1 = ( $\frac{x}{\sqrt{x^2+y^2}}$ , $\frac{y}{\sqrt{x^2+y^2}}$ )
+
+Vector2.Normalize(v1)  ⇔  v1:Normalize()  ⇔  $v1 = \bigg( \frac{x}{\sqrt{x^2+y^2}} , \frac{y}{\sqrt{x^2+y^2}} \bigg)$
+```lua
+Vector2.Normalize(v1)
+print("v1 x:"..tostring(v1.x).." y:"..tostring(v1.y))
+--v1 x:0.70710682868958 y:0.70710682868958
+v2:Normalize()
+print("v2 x:"..tostring(v2.x).." y:"..tostring(v2.y))
+--v2 x:0.70710682868958 y:0.70710682868958
+```
 
 ## Vector3(数据类型)
 - 描述
-
-
+<br/>描述三维空间中的一个 `[vector]` (矢量) ，注意：构造后只读，修改实例中的 x/y/z 无意义。
 
 - 属性
-    - 
-    - 
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x
+<br/>x坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y
+<br/>y坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) z
+<br/>z坐标
 
-- 示例代码
+- 函数/示例代码
+    - 构造函数
+<br/>new( [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x ,[float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y ,[float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) z )
 ```lua
+local v1 = Vector2.new( 100 , 100 , 100 )
+local v2 = Vector2.new( 50 , 50 , 50 )
+```
+<ul><ul><li>矢量运算<br/>
+一元运算-取负运算：- v1 = ( - v1.x , - v1.y , - v1.z )<br/>
+二元运算：v1 ▽ v2 = ( v1.x ▽ v2.x , v1.y ▽ v2.y , v1.z ▽ v2.z ) ，其中 ▽ ∈ { + , - , * , / } ，即运算符可以是加减乘除这四则运算。</li></ul></ul>
 
+```lua
+local v3 = v1 + v2
+local v4 = v1 - v2
+local v5 = v1 * v2
+local v6 = v1 / v2
+local v7 = - v1
+
+print("v1 x:"..tostring(v1.x).." y:"..tostring(v1.y).." z:"..tostring(v1.z))
+print("v2 x:"..tostring(v2.x).." y:"..tostring(v2.y).." z:"..tostring(v2.z))
+print("v3 x:"..tostring(v3.x).." y:"..tostring(v3.y).." z:"..tostring(v3.z))
+print("v4 x:"..tostring(v4.x).." y:"..tostring(v4.y).." z:"..tostring(v4.z))
+print("v5 x:"..tostring(v5.x).." y:"..tostring(v5.y).." z:"..tostring(v5.z))
+print("v6 x:"..tostring(v6.x).." y:"..tostring(v6.y).." z:"..tostring(v6.z))
+print("v7 x:"..tostring(v7.x).." y:"..tostring(v7.y).." z:"..tostring(v7.z))
+
+--v1 x:100 y:100 z:100
+--v2 x:50 y:50 z:100
+--v3 x:150 y:150 z:150
+--v4 x:50 y:50 z:50
+--v5 x:5000 y:5000 z:5000
+--v6 v6 x:2 y:2 z:2
+--v7 x:-100 y:-100 z:-100
+```
+<ul><ul><li>单位化函数</li></ul></ul>
+
+Vector3.Normalize(v1)  ⇔  v1:Normalize()  ⇔  $v1 = \bigg( \frac{x}{\sqrt{x^2+y^2+z^2}} , \frac{y}{\sqrt{x^2+y^2+z^2}} , \frac{z}{\sqrt{x^2+y^2+z^2}} \bigg)$
+```lua
+Vector3.Normalize(v1)
+print("v1 x:"..tostring(v1.x).." y:"..tostring(v1.y).." z:"..tostring(v1.z))
+--v1 x:0.57735025882721 y:0.57735025882721 z:0.57735025882721
+v2:Normalize()
+print("v2 x:"..tostring(v2.x).." y:"..tostring(v2.y).." z:"..tostring(v2.z))
+--v2 x:0.57735025882721 y:0.57735025882721 z:0.57735025882721
 ```
 
 ## Vector4
 - 描述
-
-
+<br/>描述四维空间中的一个 `[vector]` (矢量) ，注意：构造后只读，修改实例中的 x/y/z/w 无意义。
 
 - 属性
-    - 
-    - 
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x
+<br/>x坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y
+<br/>y坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) z
+<br/>z坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) w
+<br/>w坐标
 
-- 示例代码
+- 函数/示例代码
+    - 构造函数
+<br/>new( [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x ,[float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y ,[float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) z ,[float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) w )
 ```lua
+local v1 = Vector2.new( 100 , 100 , 100 , 1 )
+local v2 = Vector2.new( 50 , 50 , 50 , 1 )
+```
+<ul><ul><li>矢量运算<br/>
+一元运算-取负运算：- v1 = ( - v1.x , - v1.y , - v1.z , - v1.w )<br/>
+二元运算：v1 ▽ v2 = ( v1.x ▽ v2.x , v1.y ▽ v2.y , v1.z ▽ v2.z , v1.w ▽ v2.w ) ，其中 ▽ ∈ { + , - , * , / } ，即运算符可以是加减乘除这四则运算。</li></ul></ul>
 
+```lua
+local v3 = v1 + v2
+local v4 = v1 - v2
+local v5 = v1 * v2
+local v6 = v1 / v2
+local v7 = - v1
+
+print("v1 x:"..tostring(v1.x).." y:"..tostring(v1.y).." z:"..tostring(v1.z).." w:"..tostring(v1.w))
+print("v2 x:"..tostring(v2.x).." y:"..tostring(v2.y).." z:"..tostring(v2.z).." w:"..tostring(v2.w))
+print("v3 x:"..tostring(v3.x).." y:"..tostring(v3.y).." z:"..tostring(v3.z).." w:"..tostring(v3.w))
+print("v4 x:"..tostring(v4.x).." y:"..tostring(v4.y).." z:"..tostring(v4.z).." w:"..tostring(v4.w))
+print("v5 x:"..tostring(v5.x).." y:"..tostring(v5.y).." z:"..tostring(v5.z).." w:"..tostring(v5.w))
+print("v6 x:"..tostring(v6.x).." y:"..tostring(v6.y).." z:"..tostring(v6.z).." w:"..tostring(v6.w))
+print("v7 x:"..tostring(v7.x).." y:"..tostring(v7.y).." z:"..tostring(v7.z).." w:"..tostring(v7.w))
+
+--v1 x:100 y:100 z:100 w:1
+--v2 x:50 y:50 z:50 w:1
+--v3 x:150 y:150 z:150 w:2
+--v4 x:50 y:50 z:50 w:0
+--v5 x:5000 y:5000 z:5000 w:1
+--v6 x:2 y:2 z:2 w:1
+--v7 x:-100 y:-100 z:-100 w:-1
+```
+<ul><ul><li>单位化函数</li></ul></ul>
+
+Vector4.Normalize(v1)  ⇔  v1:Normalize()  ⇔  $v1 = \bigg( \frac{x}{\sqrt{x^2+y^2+z^2+w^2}} , \frac{y}{\sqrt{x^2+y^2+z^2+w^2}} , \frac{z}{\sqrt{x^2+y^2+z^2+w^2}} , \frac{w}{\sqrt{x^2+y^2+z^2+w^2}} \bigg)$
+```lua
+Vector4.Normalize(v1)
+print("v1 x:"..tostring(v1.x).." y:"..tostring(v1.y).." z:"..tostring(v1.z).." w:"..tostring(v1.w))
+--v1 x:0.5773406624794 y:0.5773406624794 z:0.5773406624794 w:0.0057734064757824
+v2:Normalize()
+print("v2 x:"..tostring(v2.x).." y:"..tostring(v2.y).." z:"..tostring(v2.z).." w:"..tostring(v2.w))
+--v2 x:0.57731175422668 y:0.57731175422668 z:0.57731175422668 w:0.011546235531569
 ```
 
 ## Ray
 - 描述
-
-
+<br/>射线，构造后只读。
 
 - 属性
-    - 
-    - 
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) Origin
+<br/>射线起点
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) Direction
+<br/>射线方向
+    - Ray Unit
+<br/>单位射线
 
 - 函数
-    - 
-    - 
+    - [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型)&nbsp;ClosestPoint
+ (Ray ray, [Vector3](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型) point)
+<br/>射线某个方向投影的<br>point = origin + cos(theta) * unit <br/>，也表示点到射线的最先距离。
+<html><body>
+
+参数名称 | 类别
+-- | --
+ray | Ray
+point | Vector3
+返回类型 |  
+Vector3 |  
+
+</body></html>
+<ul><ul><li><a href="https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#int数据类型">int</a>
+ ClosestPoint (Ray ray, <a href="https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#vector3数据类型">Vector3</a> point)
+<br/>射线到某个位置的距离</li></ul></ul>
+<html><body>
+
+参数名称 | 类别 | 默认 | 描述
+-- | -- | -- | --
+  |   |   |  
+ray | Ray |   |  
+point | Vector3 |   |  
+返回类型 |   |   | 概要
+int |   |   | 距离
+
+</body></html>
 
 - 示例代码
 ```lua
-
+local origin = Vector3.new(0,0,0)
+local direct = Vector3.new(0,1,0)
+local ray = Ray.new(origin, direct)
+local unitRay = ray.Unit
+local pos = Vector3.new(50,10,10)
+local d = ray:Distance(pos)
+local v3 = ray:ClosestPoint(pos)
+print("Unit Ray:"..tostring(unitRay))
+--Unit Ray:userdata: 42B65808
+print("Ray Origin x:"..tostring(ray.Origin.x).." y:"..tostring(ray.Origin.y).." z:"..tostring(ray.Origin.z))
+--Ray Origin x:0 y:0 z:0
+print("Ray Direction x:"..tostring(ray.Direction.x).." y:"..tostring(ray.Direction.y).." z:"..tostring(ray.Direction.z))
+--Ray Direction x:0 y:1 z:0
+print("d:"..tostring(d))
+--d:50.990196228027
+print("v3:x:"..tostring(v3.x).." y:"..tostring(v3.y).." z:"..tostring(v3.z))
+--v3:x:0 y:10 z:0
 ```
 
 ## Rect
 - 描述
-
-
+<br/>矩形，构造后只读。
 
 - 属性
-    - 
-    - 
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) Left
+<br/>左边界的x坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) Right
+<br/>右边界的x坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) Top
+<br/>上边界的y坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) Bottom
+<br/>下边界的y坐标
 
 - 示例代码
 ```lua
-
+local rect = Rect.new(0,1,2,3)
+print("Left:"..tostring(rect.Left).." Right:"..tostring(rect.Right).." Top:"..tostring(rect.Top).." Bottom:"..tostring(rect.Bottom))
+--Left:0 Right:2 Top:1 Bottom:3
 ```
 
 ## ColorQuad
 - 描述
-
-
-
+<br/>存储颜色值的变量，注意：构造后只读，修改实例中的 R/G/B/A 无意义。
 - 属性
-    - 
-    - 
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) R
+<br/>Red表示红色度
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) G
+<br/>Green表示绿色度
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) B
+<br/>Blue表示蓝色度
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) A
+<br/>Alpah表示透明度
 
 - 示例代码
 ```lua
+--同ColorValue的区别是 取值区间是0-255
+local color = ColorQuad.new(100,100,100,255)
 
+print("color R:"..tostring(color.R).." G:"..tostring(color.G).." B:"..tostring(color.B).." A:"..tostring(color.A))
+--color R:100 G:100 B:100 A:255
 ```
 
 ## ColorValue
 - 描述
-
-
-
+<br/>存储颜色值的变量，注意：构造后只读，修改实例中的 R/G/B/A 无意义。
 - 属性
-    - 
-    - 
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) R
+<br/>Red表示红色度
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) G
+<br/>Green表示绿色度
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) B
+<br/>Blue表示蓝色度
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) A
+<br/>Alpah表示透明度
 
 - 示例代码
 ```lua
+--同ColorQuad的区别是 取值区间是0-1.0f
+local color = ColorValue.new(0,0,0,0.0f)
 
+print("color R:"..tostring(color.R).." G:"..tostring(color.G).." B:"..tostring(color.B).." A:"..tostring(color.A))
+--color R:0 G:0 B:0 A:0.0f
 ```
 
 ## Quaternion
-- 描述
-
-
-
-- 函数
-    - 
-    - 
-
-- 示例代码
+- 描述：四元数
+- 函数/示例代码
 ```lua
+local q1 = Quaternion.new(0,0,2,1)
+local q2 = Quaternion.new(0,0,5,1)
+local alpha = 0.8
+--两个四元数间的线性插值
+local q3 = q1:Lerp(q2, alpha)
 
-```[float](https://studio.miniworldgame.com/wiki/Api/DataType/Float.html)  [x](https://studio.miniworldgame.com/wiki/Api/DataType/Vector2.html)
-x坐标
+print("q3:"..tostring(q3))
+--q3:userdata: 41E1E338
+local angle = 20
+local dir = Vector3.new(0,0,1)
+--通过传入的朝向和角度来旋转
+q1:RotateAxisAngle(dir, angle)
+
+local lookDirV3 = q1:LookDir()
+print("lookDirV3 x:"..tostring(lookDirV3.x).." y:"..tostring(lookDirV3.y).." z:"..tostring(lookDirV3.z))
+--lookDirV3 x:0 y:0 z:1
+
+--传入一个方向做旋转
+local v3 = q1:RotateToDir(dir)
+print("v3 x:"..tostring(v3.x).." y:"..tostring(v3.y).." z:"..tostring(v3.z))
+--v3 x:0 y:0 z:1
+
+local va = Vector3.new(0,0,1)
+local vb = Vector3.new(0,0,2)
+local q4 = Quaternion.LookAt(va, vb)
+print("q4:"..tostring(q4))
+--q4:userdata: 41E25D98
+--传入三个角度得到该方向的单位四元数
+local q5 = Quaternion.FromEuler(1.0,2.0,3.0)
+print("q5:"..tostring(q5))
+--q5:userdata: 41E26688
+local q6 = Quaternion.FromAxisAngle(Vector3.new(0,0,1), angle);
+print("q6:"..tostring(q6))
+--q6:userdata: 41E2D068
+```
