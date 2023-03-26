@@ -621,6 +621,7 @@ print("v3 x:"..tostring(v3.x).." y:"..tostring(v3.y).." z:"..tostring(v3.z))
 
 local va = Vector3.new(0,0,1)
 local vb = Vector3.new(0,0,2)
+--生成第一个四元数到第二个四元数的朝向，用第三个四元数表示
 local q4 = Quaternion.LookAt(va, vb)
 print("q4:"..tostring(q4))
 --q4:userdata: 41E25D98
