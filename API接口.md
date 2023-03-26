@@ -270,7 +270,7 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 
 ## Bool(数据类型)
 - 布尔型逻辑变量，用于判断条件是否成立。
-- 相当于一位二进制数，只有两个值：`false` 和 `true` ，false = 否 =0 ，true = 是 = 1 。
+- 相当于一位二进制数，只有两个值：`false` 和 `true` ，false = 否 = 0 ，true = 是 = 1 。
 
 ## Double
 - 双精度浮点型变量，用于存储浮点数。
@@ -294,17 +294,50 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 
 ## Vector2
 - 描述
-
-
+描述二维空间中的一个 `[vector]` (矢量) ，注意：构造后只读，修改实例中的 x/y 无意义。
 
 - 属性
-    - 
-    - 
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x
+<br/>x坐标
+    - [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y
+<br/>y坐标
 
-- 示例代码
+- 函数示例代码
+    - 构造函数
+<br/>new( [float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) x ,[float](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#float) y )
 ```lua
-
+local v1 = Vector2.new( 100 , 100 )
+local v2 = Vector2.new( 50 , 50 )
 ```
+<ul><ul><li>矢量运算<br/>
+一元运算-取负运算：- v1 = ( - v1.x , - v1.y )<br/>
+二元运算：v1 ▽ v2 = ( v1.x ▽ v2.x , v1.y ▽ v2.y ) ，其中 ▽ ∈ { + , - , * , / } ，即运算符可以是加减乘除这四则运算。</li></ul></ul>
+
+```lua
+local v3 = v1 + v2
+local v4 = v1 - v2
+local v5 = v1 * v2
+local v6 = v1 / v2
+local v7 = - v1
+
+print("v1 x:"..tostring(v1.x).." y:"..tostring(v1.y))
+print("v2 x:"..tostring(v2.x).." y:"..tostring(v2.y))
+print("v3 x:"..tostring(v3.x).." y:"..tostring(v3.y))
+print("v4 x:"..tostring(v4.x).." y:"..tostring(v4.y))
+print("v5 x:"..tostring(v5.x).." y:"..tostring(v5.y))
+print("v6 x:"..tostring(v6.x).." y:"..tostring(v6.y))
+print("v7 x:"..tostring(v7.x).." y:"..tostring(v7.y))
+
+--v1 x:100 y:100
+--v2 x:50 y:50
+--v3 x:150 y:150
+--v4 x:50 y:50
+--v5 x:5000 y:5000
+--v6 x:2 y:2
+--v7 x:-100 y:-100
+```
+<ul><ul><li>单位化函数</li></ul></ul>
+Vector2.Normalize(v1) ⇔ v1 = ( $\frac{x}{\sqrt{x^2+y^2}}$ , $\frac{y}{\sqrt{x^2+y^2}}$ )
 
 ## Vector3(数据类型)
 - 描述
@@ -406,4 +439,5 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 - 示例代码
 ```lua
 
-```
+```[float](https://studio.miniworldgame.com/wiki/Api/DataType/Float.html)  [x](https://studio.miniworldgame.com/wiki/Api/DataType/Vector2.html)
+x坐标
