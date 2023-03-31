@@ -259,7 +259,383 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 ```
 
 # 类
+## 脚本
+### CustomFunction
 
+
+### CustomNotify
+
+
+### LocalScript
+
+
+### ModuleScript
+
+
+### ModuleScript
+
+
+### RemoteEvent
+
+
+### RemoteFunction
+
+
+### RunService
+
+
+### Script
+
+
+### Timer
+
+
+## 界面
+
+
+### Decal
+
+
+### UIBase
+
+
+### UIBillboard
+
+
+### UIButton
+
+
+### UIComponent
+
+
+### UIDropDownBox
+
+
+### UIImage
+
+
+### UIList
+
+
+### UIModelView
+
+
+### UIMovieClip
+
+
+### UIRoot
+
+
+### UITextInput
+
+
+### UITextLabel
+
+
+### UIVideoImage
+
+
+### WorkSpace
+
+
+## 建造
+### Block
+
+
+### BlockMaterial
+
+
+### BluePrint
+
+
+### CubeBlockMaterial
+
+
+### GeoSolid
+
+
+### Light
+
+
+### Material
+
+
+### SolidBlockMaterial
+
+
+### Terrain
+
+
+### UIModelFolder
+
+
+## 角色
+### Actor
+
+
+### AIBase
+
+
+### AITaskEntry
+
+
+### ClientActor
+
+
+### ClientMob
+
+
+### Model
+
+
+## 输入
+### ClickDetector
+
+
+### ContextActionService
+
+
+### InputObject
+
+
+### InputObjectSignal
+
+
+## 声音
+### DefaultSound
+
+
+### Sound
+
+
+### SoundGroup
+
+
+### SoundService
+
+
+## 特效
+### DefaultEffect
+
+
+### EffectObject
+
+
+### Exposion
+
+
+### Fire
+
+
+### Particle
+
+
+### ParticleSmoke
+
+
+### PostEffectService
+
+
+## 动画
+### Animation
+- 描述<br/>
+继承自[AnimatorBase
+](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口/animatorbase)
+- 函数
+    - bool IsValid
+<br/>检测是否已经失效了 (底层数据已经失效了)
+    - void Clear
+<br/>清空持有的 `Asset` 和清空加载
+    - bool IsPlaying (string clipName)
+<br/>是否正在播放某个切片
+    - void Stop (string clipName)
+<br/>停止某个动画切片播放
+    - void SetSpeed (string clipName, float speed)
+<br/>设置某个动画切片播放速度
+    - void Rewind (string clipName)
+<br/>设置某个动画从头开始播放
+    - void SetWrapMode (string clipName, AnimationWrapMode mode)
+<br/>设置某个动画切片 `wrap` 模式（动画边缘处理）
+    - vector<AnimationAsset>  GetClips ()
+<br/>获取当前 `animation` 持有的所有动画切片资源
+    - void SetClips (vector<AnimationAsset>)
+<br/>设置当前animation持有的动画切片资源
+    - void SetDefaultClip (AnimationAsset asset)
+<br/>设置默认的动画切片 (如果没有持有则会新增持有)
+    - void Play (string clipName, AnimationPlayMode mode)
+<br/>播放切片
+    - void Blend (string clipName, float targetWeight, float time)
+<br/>设置切片动画混合权重
+    - void CrossFade (string clipName, float targetWeight, AnimationPlayMode mode)
+<br/>设置切片动画渐变 (fade)
+    - void AddClip (AnimationAsset asset, string name, int firstFrame, int lastFrame, bool loop)
+<br/>添加一个切片动画
+    - void RemoveClip (string clipName)
+<br/>移除一个切片动画
+    - bool GetAutoPlay ()
+<br/>获取是否自动播放
+    - void SetAutoPlay (bool autoPlay)
+<br/>设置是否自动播放
+
+### Animator
+
+
+### AnimatorBase
+
+
+### AnimatorController
+
+
+### AnimatorLayer
+
+
+### AnimatorLayerData
+
+
+### AnimatorStateData
+
+
+### AnimatorStateMachineData
+
+
+### AttributeAnimation
+
+
+### Sequence
+
+
+### TweenService
+
+
+### UITween
+
+
+### UserInputService
+
+
+## 物理
+### Attachment
+
+
+### BindAttachment
+
+
+### FixedJoint
+
+
+### HingeJoint
+
+
+### PhysXService
+
+
+### SpringJoint
+
+
+### StickJoint
+
+
+### Weld
+
+
+## 玩法
+### Area
+
+
+### Camera
+
+
+### Chat
+
+
+### CoreUI
+
+
+### Environment
+
+
+### GameSetting
+
+
+### LocalPlayer
+
+
+### SpawnLocation
+
+
+### SpawnService
+
+
+### Team
+
+
+### Teams
+
+
+### TeleportService
+
+
+### Tool
+
+
+### Voxel
+
+
+### WorldService
+
+
+## 服务
+### AssetServiceHost
+
+
+### AssetServiceRemote
+
+
+### CloudService
+
+
+### CollectionService
+
+
+### ContentService
+
+
+### FriendsService
+
+
+### GameNode
+
+
+### LocalFirst
+
+
+### MainStorage
+
+
+### MaterialService
+
+
+### MouseService
+
+
+### NetService
+
+
+### Service
+
+
+## 值
+### Bool(类)
+
+
+### Int(类)
+
+
+### String(类)
+- **SceneStringObject**
+
+### Vector3(类)
+- **SceneVector3Object**
 
 # 枚举
 
