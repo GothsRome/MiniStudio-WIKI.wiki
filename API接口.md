@@ -682,7 +682,7 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 
 
 ### SkyPlanet
-枚举所属类：[`Environment`](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口/environment)
+枚举所属类：[`Environment`](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口#environment)
 <br/>设置天空盒的星球类型
 <html><body>
 
