@@ -291,8 +291,6 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 
 
 ## 界面
-
-
 ### Decal
 
 
@@ -402,7 +400,7 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 
 
 ## 声音
-### DefaultSound
+### DefaultSound(类)
 
 
 ### Sound
@@ -638,6 +636,176 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 - **SceneVector3Object**
 
 # 枚举
+## 动画
+### AnimationAssetType
+
+
+### AnimationPlayMode
+
+
+### AnimationWrapMode
+
+
+### StateMachineMessage
+
+
+## 特效
+### BlendModeType
+
+
+### DefaultEffect
+
+
+### EEmitterType
+
+
+### EmissionDIr
+
+
+### EmitterShape
+
+
+### ExplosionType
+
+
+### PParticleDirType
+
+
+## 玩法
+### GameStartMode
+
+
+### GameBackGroundMusic
+
+
+### ShadowDesc
+
+
+### SkyPlanet
+枚举所属类：[`Environment`](https://github.com/GothsRome/MiniStudio-WIKI/wiki/API接口/environment)
+<br/>设置天空盒的星球类型
+<html><body>
+
+SkyPlanet |   |  
+-- | -- | --
+名称 | 值 | 描述
+EARTH | 0 | 地球(迷拉星)
+TWINKLE | 1 | 萌眼星
+FLAME | 2 | 烈焰星
+VOLCANO | 3 | 火山
+PLANET_CUNSTOM | 4 | 自定义
+
+</body></html>
+
+### TimerRunState
+
+
+### Weather
+
+
+### WaterReflectedDesc
+
+
+## 界面
+### AutoSizeType
+
+
+### BlockPlaceType
+
+
+### DepthFunc
+
+
+### DownEffect
+
+
+### EasingDirection
+
+
+### EasingStyle
+
+
+### FillMethod
+
+
+### FillOrigin
+
+
+### GeoSolidFace
+
+
+### GeoSolidShape
+
+
+### InputMode
+
+
+### LayoutHRelation
+
+
+### LayoutVRelation
+
+
+### LayoutSizeRelation
+
+
+### ListLayoutType
+
+
+### MouseBehavior
+
+
+### OverflowType
+
+
+### RenderPriority
+
+
+### RotateType
+
+
+### TextHAlignment
+
+
+### TextVAlignment
+
+
+### TweenStatus
+
+
+## 输入
+### Action
+
+
+### ContextActionType
+
+
+### ContextActionResult
+
+
+### ContextActionPriority
+
+
+### KeyCode
+
+
+### ModifierKey
+
+
+### UserInputState
+
+
+### UserInputType
+
+
+## 声音
+### DefaultSound(枚举)
+
+
+### ListenerType
+
+
+### RollOffMode
 
 
 # 数据类型
