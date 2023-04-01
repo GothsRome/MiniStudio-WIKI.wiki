@@ -413,7 +413,7 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 
 
 ## 特效
-### DefaultEffect
+### DefaultEffect(类)
 
 
 ### EffectObject
@@ -653,7 +653,7 @@ trans.LocalScale = Vector3.new(20, 1, 1)
 ### BlendModeType
 
 
-### DefaultEffect
+### DefaultEffect(枚举)
 
 
 ### EEmitterType
